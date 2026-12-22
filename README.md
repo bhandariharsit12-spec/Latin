@@ -19,12 +19,6 @@ A single-file weather, air quality, and environmental dashboard I built while ba
 
 Putting this together between classes and gym sessions was honestly a lot of trial and error. Keeping everything in one HTML file meant CSS overrides would randomly clash—like dark-mode rules fighting AQI status borders or layout grids shifting on smaller screens—and free public APIs aren't always fast or consistent, so I had to add caching, timeouts, and fallbacks so a slow request wouldn't freeze the view. Still, watching a rough idea turn into something I can actually check before heading out made the debugging worth it.
 
-## Run Locally
-
-```bash
-git clone [https://github.com/bhandariharsit12-spec/Latin.git](https://github.com/bhandariharsit12-spec/Latin.git)
-cd Latin
-
 
 ## Breakdown:
 
@@ -130,5 +124,8 @@ AI's involved:
 2. Gemini
 3. Chat GPT
 
+## Run Locally
 
-
+```bash
+git clone [https://github.com/bhandariharsit12-spec/Latin.git](https://github.com/bhandariharsit12-spec/Latin.git)
+cd Latin
