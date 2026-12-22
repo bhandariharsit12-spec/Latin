@@ -3,12 +3,30 @@ Members Name: Harsit Bhandari, Sagar Tamang, Shiba Shrestha Malla, Shakti Raj Ku
 App name: Weather Feather
 
 
+# Weather Feather (Latin)
 
-Hi! This is Weather Feather (part of Latin), a web app I built to check live air quality, weather forecasts, and environmental hazards around the world—all in a single HTML file.
+A single-file weather, air quality, and environmental dashboard I built while balancing +2 (Grade 12) science classes in Nepal. Everything—layout, Obsidian OLED styling, smooth animations, and API calls—lives inside `weather-feather-sky-view-v24-obsidian-v7.html` with no build step or backend.
 
-I wanted something fast, clean, and dark-themed (Obsidian / Dark OLED) that works right in the browser without needing any backend, API keys, or complicated setup. It also includes Nepal emergency contacts and multi-language support (including Nepali!).
+## What's Inside
 
-What it can do
+* **Home & Quick Search:** Filterable feature cards plus a search bar (`#home-search`) to jump straight to a tool.
+* **Air Quality Suite (`#aqi`):** Live US AQI gauge, PM2.5, PM10, O₃, NO₂, SO₂, CO, CO₂, dust, UV, past-date lookup, **10-year AQI history** (`#past`), **smart health advice** (`#health`), **location ranking** (`#ranking`), and a **live pollution heatmap** (`#heatmap`).
+* **Weather & Comfort:** Multi-day forecast (`#weather`), **comfort index** (`#comfort`), **astronomy & daylight** (`#astronomy`), and **city compare** (`#compare`).
+* **Safety, Trends & Planning:** **Environmental monitoring** (`#env`) with USGS earthquakes, NASA EONET events, and Nepal emergency numbers; **severe weather alerts** (`#alerts`); **UV & outdoor safety** (`#outdoor`); **7-day climate trends** (`#climate`); **marine/river runoff** (`#marine`); and **24-hour commute/workout windows** (`#commute`).
+* **UI & Navigation:** Obsidian OLED theme, GPU-friendly animations, a sticky **Home** button at the top of every sub-class, and language switching (`en`, `ne`, `hi`, `es`).
+
+## Building It (Problems & Experience)
+
+Putting this together between classes and gym sessions was honestly a lot of trial and error. Keeping everything in one HTML file meant CSS overrides would randomly clash—like dark-mode rules fighting AQI status borders or layout grids shifting on smaller screens—and free public APIs aren't always fast or consistent, so I had to add caching, timeouts, and fallbacks so a slow request wouldn't freeze the view. Still, watching a rough idea turn into something I can actually check before heading out made the debugging worth it.
+
+## Run Locally
+
+```bash
+git clone [https://github.com/bhandariharsit12-spec/Latin.git](https://github.com/bhandariharsit12-spec/Latin.git)
+cd Latin
+
+
+## Breakdown:
 
 Air Quality & Health
 
@@ -100,3 +118,17 @@ The weather, AQI, and hazard numbers are model estimates, not direct street-leve
 License
 
 This project is open source and available for learning and personal use.
+
+
+IMAGES(SS):
+<img width="1252" height="683" alt="Screenshot 2026-12-22 at 3 40 35 pm" src="https://github.com/user-attachments/assets/242690c0-0fe8-497a-b16e-b3d666c64932" />
+<img width="1241" height="650" alt="Screenshot 2026-12-22 at 3 40 49 pm" src="https://github.com/user-attachments/assets/179f7289-7f8b-49b4-bb90-3c6be8bdd05f" />
+
+AI's involved:
+
+1. Claude
+2. Gemini
+3. Chat GPT
+
+
+
